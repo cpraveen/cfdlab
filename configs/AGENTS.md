@@ -1,0 +1,3 @@
+- When writing equations in tex, do not put comma or period at end of equations.
+- Do not use indentation in tex files.
+- Use BSD style for writing code.
