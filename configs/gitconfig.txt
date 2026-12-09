@@ -18,3 +18,8 @@
    defaultBranch = master
 [pull]
    rebase = false
+[gui]
+   fontdiff = -family Menlo -size 11 -weight normal -slant roman -underline 0 -overstrike 0
+   displayuntracked = false
+   commitmsgwidth = 80
+   tabsize = 3
